@@ -4,4 +4,4 @@ I am currently a student at Korea University studying hacking, with interests in
 
 <br>
 
-👉 [My CV](https://bshyuunn.github.io/Songhyun-Bae.pdf) 
+👉 [My CV](https://hyuunn.com/Songhyun-Bae.pdf) 
